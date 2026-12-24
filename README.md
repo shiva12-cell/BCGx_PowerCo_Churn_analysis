@@ -6,31 +6,18 @@ This repository contains my work for the PowerCo SME customer churn and pricing 
 
 ```
 .
-├── data/
-│   ├── raw/
-│   │   ├── client_data.csv              # 14,606 SME client records
-│   │   ├── price_data.csv               # 193,002 monthly 2015 pricing records
-│   │   └── data_for_predictions.csv     # Modeling dataset (14,606 rows)
-│   └── processed/
-│       ├── clean_data_after_eda.csv
-│       ├── clean_data_after_feature_engineering.csv
-│       └── engineered_features.csv
-├── notebooks/
-│   ├── BCGx_PowerCo_EDA.ipynb
-│   ├── BCGx_PowerCo_Feature_Engineering_and_Model.ipynb
-│   └── BCGx_PowerCo_Modeling_and_Evaluation.ipynb
-├── src/
-│   ├── run_eda.py
-│   ├── run_feature_engineering.py
-│   ├── feature_engineering_submission.py
-│   └── run_modeling_eval.py
-├── reports/
-│   ├── PowerCo_Executive_Summary.pdf
-│   ├── PowerCo_Executive_Summary.pptx
-│   └── figures/                         # Exported charts (01 to 11)
+
 ├── docs/
 │   └── Data_Description.pdf
-├── requirements.txt
+├── notebooks/
+│   ├── BCGx_PowerCo_Churn_Analysis.ipynb
+├── raw_data/
+│   │   ├── client_data.csv              # 14,606 SME client records
+│   │   ├── price_data.csv               # 193,002 monthly 2015 pricing records
+│   │   └── data_for_predictions.csv     # Modelling dataset (14,606 rows)
+├── reports/
+│   ├── figures/                         # Exported charts (01 to 11)
+│   └── PowerCo_Executive_Summary.pdf
 └── README.md
 ```
 
