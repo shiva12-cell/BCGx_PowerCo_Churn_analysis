@@ -1,6 +1,7 @@
 # BCG X PowerCo Churn Analysis
 
 This repository contains my work for the PowerCo SME customer churn and pricing sensitivity case study. The goal was to determine whether price changes drive churn among PowerCo's SME clients and whether a blanket 20% discount would help retain customers.
+https://www.theforage.com/simulations/bcg/data-science-ccdz
 
 ## Project Structure
 
