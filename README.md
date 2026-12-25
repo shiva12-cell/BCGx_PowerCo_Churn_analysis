@@ -8,8 +8,6 @@ Forage Simulation: https://www.theforage.com/simulations/bcg/data-science-ccdz
 
 ```text
 .
-├── docs/
-│   └── Data_Description.pdf
 ├── notebooks/
 │   └── BCGx_PowerCo_Churn_Analysis.ipynb
 ├── raw_data/
